@@ -18,14 +18,7 @@ unstable, which makes it a good testbed for feedback control design.
 - Modeling of the system and [linearization around the equilibrium point].
 - Analysis of the open-loop properties, such as [stability, controllability,
   observability].
-- Design of feedback controllers: [e.g. PID, state feedback, LQR].
-- Simulation and [experimental validation on the real setup, if present].
-
-## Results
-
-[One or two sentences with the main outcome, e.g. settling time, overshoot,
-or robustness to disturbances. Add a plot or a photo of the setup in
-`figures/` and link it here.]
+- Design of feedback controllers: [e.g. PD, state feedback].
 
 ## Contents
 
