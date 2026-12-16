@@ -32,13 +32,7 @@ or robustness to disturbances. Add a plot or a photo of the setup in
 | Path | Description |
 |------|-------------|
 | [`doc/`](doc/) | Thesis document (PDF) |
-| `src/` | [Matlab/Simulink models and scripts, if you add them] |
-| `figures/` | [Plots and pictures of the setup] |
 
 ## Tools
 
-[Matlab / Simulink / Arduino IDE / ESP-IDF, only those you actually used]
-
-## Author
-
-[Your name], Università degli Studi di Perugia.
+[Matlab / Simulink]
